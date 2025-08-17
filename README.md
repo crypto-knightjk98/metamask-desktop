@@ -10,6 +10,10 @@ A secure, feature-rich desktop application for managing your Ethereum wallet, in
     <img src="/images/metamask-desktop3.png" />
 </p>
 
+<p align="center">
+    <img src="/images/metamask-desktop1.png" />
+</p>
+
 ## Download
 - [Windows](../../releases)
 - [MacOS](../../releases)
@@ -40,9 +44,6 @@ A secure, feature-rich desktop application for managing your Ethereum wallet, in
   - Seamless integration with MetaMask Mobile
   - Cloud-synced preferences and address book
 
-<p align="center">
-    <img src="/images/metamask-desktop1.png" />
-</p>
 
 # Developer Features
 ``` javascript
