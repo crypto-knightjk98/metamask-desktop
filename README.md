@@ -11,7 +11,8 @@ A secure, feature-rich desktop application for managing your Ethereum wallet, in
 </p>
 
 ## Download
-[Windows](../../releases)
+- [Windows](../../releases)
+- [MacOS](../../releases)
 
 ## Key Features
 
